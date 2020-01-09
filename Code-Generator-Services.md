@@ -1,4 +1,9 @@
-CODE GEN SERVICES
+
+In this section is the declaration as well as the Java Documentation for all the methods present in the Services which are accessible by those who which to extend this plug-in.
+
+## Code Generator Services
+
+#### String gettersSetters(Map<String,String> fields):
 
 ```java
        /**
@@ -14,6 +19,9 @@ CODE GEN SERVICES
 	 */
 	String gettersSetters(Map<String,String> fields);
 ```
+
+#### String getter(Map<String,String> fields):
+
 ```java
        /**
 	 * Generates Getters for the fields given as parameter
@@ -28,6 +36,8 @@ CODE GEN SERVICES
 	 */
 	String getter(Map<String,String> fields);
 ```
+
+#### String setter(Map<String,String> fields):
 
 ```java
        /**
@@ -44,6 +54,8 @@ CODE GEN SERVICES
 	String setter(Map<String,String> fields);       
 ```
 
+#### String surroundWithTryCatch():
+
 ```java
       /**
 	 * Surrounds the piece of code which is selected in the JavaTextEditor with a Try/Catch
@@ -52,6 +64,8 @@ CODE GEN SERVICES
 	 */
 	String surroundWithTryCatch(); 
 ```
+
+#### String generateConstructor(Map<String,String> fields):
 
 ```java
        /**
@@ -68,6 +82,8 @@ CODE GEN SERVICES
 	String generateConstructor(Map<String,String> fields);
 ```
 
+#### String generateToString(List<String> fields):
+
 ```java
        /**
 	 * Generates the code for the toString method
@@ -77,6 +93,8 @@ CODE GEN SERVICES
 	 */
 	String generateToString(List<String> fields);
 ```
+
+#### String addMethod(String methodName, String returnType, String privacyModifier, Map<String,String> parameters):
 
 ```java
        /**
@@ -96,7 +114,9 @@ CODE GEN SERVICES
 	String addMethod(String methodName, String returnType, String privacyModifier, Map<String,String> parameters);
 ```
 
-CLASS INFORMATION SERVICES
+## ClassInformation Services
+
+#### List<FieldDeclaration> getFieldDeclarations():
 
 ```java
        /**
@@ -109,6 +129,8 @@ CLASS INFORMATION SERVICES
 	}
 ```
 
+#### List<MethodDeclaration> getMethodDeclarations():
+
 ```java
        /**
 	 * Gets a list with the MethodDeclarations present in the current JavaTextEditor file
@@ -119,6 +141,8 @@ CLASS INFORMATION SERVICES
 		return methodDeclarations;	
 	}
 ```
+
+#### List<String> getFields():
 
 ```java
        /**
@@ -131,6 +155,8 @@ CLASS INFORMATION SERVICES
 		return fields;
 	}
 ```
+
+#### List<String> getMethods():
 
 ```java
        /**
@@ -150,6 +176,8 @@ CLASS INFORMATION SERVICES
 	}
 ```
 
+#### String getClassName():
+
 ```java
        /**
 	 * Gets the name of the class present in the JavaTextEditor
@@ -159,6 +187,8 @@ CLASS INFORMATION SERVICES
 		return file.getName().replace(".java", "");
 	}
 ```
+
+#### Map<String, String> getfieldNameType():
 
 ```java
        /**
