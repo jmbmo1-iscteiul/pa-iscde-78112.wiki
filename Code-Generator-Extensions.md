@@ -1,4 +1,5 @@
-Welcome to the pa-iscde-78112 wiki!
+To extend this component you will need to implement the following interface. It allows the user to return a String with the code to generate upon pressing the respective component extension button with the help of ClassInformation and CodeGenerator Services.. 
+
 ```java
        /**
 	 * Generates the code to be inserted in the JavaTextEditor upon pressing the respective button
