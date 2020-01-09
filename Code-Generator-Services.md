@@ -95,15 +95,3 @@ CODE GEN SERVICES
 	 */
 	String addMethod(String methodName, String returnType, String privacyModifier, Map<String,String> parameters);
 ```
-
-```java
-       
-```
-
-```java
-       
-```
-
-```java
-       
-```
